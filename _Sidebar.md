@@ -6,7 +6,6 @@
 - [Code](https://github.com/promisemee/Shell/wiki/Code)
 
 ## 기능
-- [shell_loop](https://github.com/promisemee/Shell/wiki/shell_loop())
 - [pipeline](https://github.com/promisemee/Shell/wiki/Pipeline)
 - [redirection](https://github.com/promisemee/Shell/wiki/Redirection)
 - builtin functions
