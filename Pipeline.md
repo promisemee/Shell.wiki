@@ -1,6 +1,9 @@
-## Pipeline
+# Pipeline('|')
 
+## Screenshot
 ![pipe](https://github.com/promisemee/Shell/blob/master/img/pipe.png)
+
+파이프는 인터프로세스 커뮤니케이션의 한 방법으로 한 데이터 처리의 출력이 다음 데이터의 입력으로 이어지는 형태로 연결되는 구조를 말한다. pipe()함수를 이용하여 구현하며 본 쉘에서는 fork() 함수와 while 루프를 이용하여 한 커맨드 라인에 파이프를 여러개 쓸 수 있도록 만들었다.
 
 ## Code 
 ```
