@@ -8,7 +8,7 @@
 - [shell_loop](https://github.com/promisemee/Shell/wiki/shell_loop())
 - [pipeline](https://github.com/promisemee/Shell/wiki/Pipeline)
 - [redirection](https://github.com/promisemee/Shell/wiki/Redirection)
-
+- builtin functions
 ### builtin
 - [hi](https://github.com/promisemee/Shell/wiki/hi)
 - [cd](https://github.com/promisemee/Shell/wiki/cd)
