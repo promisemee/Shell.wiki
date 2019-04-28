@@ -1,6 +1,17 @@
-## Redirection 
+# Redirection ('>', '<')
 
+## Screenshot
 ![redir](https://github.com/promisemee/Shell/blob/master/img/redirection.png)
+
+
+리다이렉션은 인터프로세서 커뮤니케이션의 한 방식으로, 데이터의 입출력 방향을 바꾸는 것을 말한다. 
+
+| 기호 | 의미 | 예시 |
+| -- | ---- | ---- |
+| <  | 파일에서 입력을 취한다  | cat < test.txt |
+| >  | 출력을 파일로 보낸다  | cat test.txt > test2.txt |
+
+
 
 ## Code 
 ```
