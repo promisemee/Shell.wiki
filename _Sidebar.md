@@ -6,7 +6,13 @@
 
 ## 기능
 - [shell_loop](https://github.com/promisemee/Shell/wiki/shell_loop())
-- [builtin](https://github.com/promisemee/Shell/wiki/builtin-functions)
 - [pipeline](https://github.com/promisemee/Shell/wiki/Pipeline)
 - [redirection](https://github.com/promisemee/Shell/wiki/Redirection)
 
+### builtin
+-[hi](https://github.com/promisemee/Shell/wiki/hi)
+-[cd](https://github.com/promisemee/Shell/wiki/cd)
+-[history](https://github.com/promisemee/Shell/wiki/history)
+-[help](https://github.com/promisemee/Shell/wiki/help)
+-[builtin](https://github.com/promisemee/Shell/wiki/builtin)
+-[exit](https://github.com/promisemee/Shell/wiki/exit)
